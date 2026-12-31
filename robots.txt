@@ -33,3 +33,4 @@ User-agent: Reflectionbot
 User-agent: webzio-extended
 Disallow: /shub/
 Disallow: /mySite/shub-demo/
+Disallow: /shub-users/
